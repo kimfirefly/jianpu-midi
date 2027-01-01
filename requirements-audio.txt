@@ -1,0 +1,5 @@
+# Optional dependencies for wav2midi.py (audio -> monophonic MIDI)
+# and for running the full test suite including the audio transcription tests.
+-r requirements.txt
+numpy>=1.23
+librosa>=0.9

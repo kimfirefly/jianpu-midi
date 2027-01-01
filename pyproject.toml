@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jianpu-midi"
+version = "0.1.0"
+description = "Jianpu (numbered musical notation) to/from MIDI converter with monophonic audio-to-MIDI helper"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "kimfirefly" }]
+dependencies = [
+    "pretty_midi>=0.2.10",
+]
+
+[project.optional-dependencies]
+audio = [
+    "numpy>=1.23",
+    "librosa>=0.9",
+]
+
+[project.scripts]
+jianpu-midi = "jianpu_midi:main"
+wav2midi = "wav2midi:main"
+
+[tool.setuptools]
+py-modules = ["jianpu_midi", "wav2midi"]

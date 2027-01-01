@@ -1,0 +1,3 @@
+# Core dependency: jianpu <-> MIDI file conversion (pretty_midi)
+# Pure jianpu text parsing does not import pretty_midi at all.
+pretty_midi>=0.2.10
